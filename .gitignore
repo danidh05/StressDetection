@@ -1,0 +1,5 @@
+"*.avi" 
+"*.pkl" 
+"__pycache__/" 
+".ipynb_checkpoints/" 
+"master_features.csv" 
